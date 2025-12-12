@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Web Ascent | Learning Path</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>Web Ascent 🚀</h1>
+        <div id="user-info">
+            <span id="username">Learner123</span> |
+            Points: <span id="points-counter">0</span>
+        </div>
+    </header>
+
+    <main>
+        <h2>Your Learning Path</h2>
+
+        <!-- Progress Bar -->
+        <div id="progress-bar-container">
+            <div id="progress-bar-fill"></div>
+            <span id="progress-text">0% Completed</span>
+        </div>
+
+        <!-- Lesson Cards -->
+        <section id="lesson-container"></section>
+
+        <section id="rewards-section">
+            <h3>🏆 Earned Badges</h3>
+            <ul id="badges-list"></ul>
+        </section>
+    </main>
+
+    <!-- Quiz Modal -->
+    <div id="quiz-modal" class="modal hidden">
+        <div class="modal-content">
+            <h3 id="quiz-question"></h3>
+            <div id="quiz-options"></div>
+            <button class="close-btn" onclick="closeQuiz()">Cancel</button>
+        </div>
+    </div>
+
+    <script src="scripts/data.js"></script>
+    <script src="scripts/app.js"></script>
+</body>
+
+</html>
